@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+composer.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Config files with sensitive data
+config/config.php
+
+# Logs
+*.log
+logs/
+error.log
+
+# Temporary files
+debug_*.php
+temp/
+tmp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP specific
+vendor/
+.php_cs.cache
+.phpunit.result.cache
+
+# Build outputs
+dist/
+build/

@@ -1,0 +1,11 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+
+// Destroy the session completely
+session_unset();
+session_destroy();
+
+// Redirect to login page
+header("Location: /auth/login.php");
+exit();
+?>
